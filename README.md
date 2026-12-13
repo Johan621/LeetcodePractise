@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Johan621/LeetcodePractise/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1323-maximum-69-number](https://github.com/Johan621/LeetcodePractise/tree/master/1323-maximum-69-number) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Johan621/LeetcodePractise/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1925-count-square-sum-triples](https://github.com/Johan621/LeetcodePractise/tree/master/1925-count-square-sum-triples) |
 | [1927-sum-game](https://github.com/Johan621/LeetcodePractise/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Johan621/LeetcodePractise/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/Johan621/LeetcodePractise/tree/master/2413-smallest-even-multiple) |
@@ -677,6 +678,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1925-count-square-sum-triples](https://github.com/Johan621/LeetcodePractise/tree/master/1925-count-square-sum-triples) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Johan621/LeetcodePractise/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Johan621/LeetcodePractise/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
