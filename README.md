@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Johan621/LeetcodePractise/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/Johan621/LeetcodePractise/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Johan621/LeetcodePractise/tree/master/0049-group-anagrams) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Johan621/LeetcodePractise/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/Johan621/LeetcodePractise/tree/master/0205-isomorphic-strings) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Johan621/LeetcodePractise/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Johan621/LeetcodePractise/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/Johan621/LeetcodePractise/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/Johan621/LeetcodePractise/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Johan621/LeetcodePractise/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Johan621/LeetcodePractise/tree/master/0046-permutations) |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Johan621/LeetcodePractise/tree/master/0036-valid-sudoku) |
 | [0059-spiral-matrix-ii](https://github.com/Johan621/LeetcodePractise/tree/master/0059-spiral-matrix-ii) |
 | [0130-surrounded-regions](https://github.com/Johan621/LeetcodePractise/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Johan621/LeetcodePractise/tree/master/0200-number-of-islands) |
