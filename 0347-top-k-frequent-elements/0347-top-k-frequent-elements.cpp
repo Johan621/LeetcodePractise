@@ -1,26 +1,22 @@
 class Solution {
-private:
-    static bool comp(const pair<int,int>& a, const pair<int,int>& b){
-            return a.second>b.second;
-    };
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
-        unordered_map<int,int> mp;
+        unordered_map<int,int> freq;
         for(int num:nums){
-            mp[num]++;
+            freq[num]++;
         }
         priority_queue<pair<int,int>,vector<pair<int,int>>,greater<pair<int,int>>> pq;
-        for(auto& it:mp){
+        for(auto& it:freq){
             pq.push({it.second,it.first});
             if(pq.size()>k){
                 pq.pop();
             }
         }
-        vector<int> ans;
+        vector<int> arr;
         while(!pq.empty()){
-            ans.push_back(pq.top().second);
+            arr.push_back(pq.top().second);
             pq.pop();
         }
-        return ans;
+        return arr;
     }
 };
