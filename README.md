@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Johan621/LeetcodePractise/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Johan621/LeetcodePractise/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Johan621/LeetcodePractise/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/Johan621/LeetcodePractise/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Johan621/LeetcodePractise/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Johan621/LeetcodePractise/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Johan621/LeetcodePractise/tree/master/0242-valid-anagram) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Johan621/LeetcodePractise/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/Johan621/LeetcodePractise/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Johan621/LeetcodePractise/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/Johan621/LeetcodePractise/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/Johan621/LeetcodePractise/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/Johan621/LeetcodePractise/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Johan621/LeetcodePractise/tree/master/0268-missing-number) |
@@ -429,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Johan621/LeetcodePractise/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Johan621/LeetcodePractise/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Johan621/LeetcodePractise/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Johan621/LeetcodePractise/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Johan621/LeetcodePractise/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Johan621/LeetcodePractise/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Johan621/LeetcodePractise/tree/master/0455-assign-cookies) |
@@ -784,4 +787,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Johan621/LeetcodePractise/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Johan621/LeetcodePractise/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Johan621/LeetcodePractise/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Johan621/LeetcodePractise/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
