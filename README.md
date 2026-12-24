@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Johan621/LeetcodePractise/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Johan621/LeetcodePractise/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Johan621/LeetcodePractise/tree/master/0059-spiral-matrix-ii) |
+| [0066-plus-one](https://github.com/Johan621/LeetcodePractise/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Johan621/LeetcodePractise/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Johan621/LeetcodePractise/tree/master/0084-largest-rectangle-in-histogram) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Johan621/LeetcodePractise/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Johan621/LeetcodePractise/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Johan621/LeetcodePractise/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Johan621/LeetcodePractise/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/Johan621/LeetcodePractise/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Johan621/LeetcodePractise/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Johan621/LeetcodePractise/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/Johan621/LeetcodePractise/tree/master/0168-excel-sheet-column-title) |
